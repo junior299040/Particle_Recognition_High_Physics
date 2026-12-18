@@ -29,3 +29,6 @@ openpyxl==3.1.5
 # Database
 
 SQLAlchemy==2.0.44
+
+# Tersorflow
+tensorflow==2.20.0
